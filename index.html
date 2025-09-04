@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title data-fr="Association Santa Basketball Club (ASBC)" data-en="Santa Basketball Club Association (ASBC)">Association Santa Basketball Club (ASBC)</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <div class="container nav-inner">
+      <div class="brand">
+        <img class="brand-logo" src="assets/logo-asbc.jpg" alt="Logo ASBC" />
+        <span class="brand-title" data-fr="ASBC · Association Santa Basketball Club" data-en="ASBC · Santa Basketball Club">ASBC · Association Santa Basketball Club</span>
+      </div>
+      <div class="menu">
+        <a href="#accueil" data-fr="Accueil" data-en="Home">Accueil</a>
+        <a href="#apropos" data-fr="À propos" data-en="About">À propos</a>
+        <a href="#equipes" data-fr="Équipes" data-en="Teams">Équipes</a>
+        <a href="#calendrier" data-fr="Calendrier" data-en="Schedule">Calendrier</a>
+        <a href="#actus" data-fr="Actualités" data-en="News">Actualités</a>
+        <a href="#galerie" data-fr="Galerie" data-en="Gallery">Galerie</a>
+        <a href="#contact" class="cta" data-fr="Contact" data-en="Contact">Contact</a>
+        <select id="langSwitcher" aria-label="Choisir la langue">
+          <option value="fr">FR</option>
+          <option value="en">EN</option>
+        </select>
+      </div>
+      <button class="hamb" aria-label="Ouvrir le menu">☰</button>
+    </div>
+    <div id="mobileMenu" class="mobile" aria-hidden="true">
+      <a href="#accueil" data-fr="Accueil" data-en="Home">Accueil</a>
+      <a href="#apropos" data-fr="À propos" data-en="About">À propos</a>
+      <a href="#equipes" data-fr="Équipes" data-en="Teams">Équipes</a>
+      <a href="#calendrier" data-fr="Calendrier" data-en="Schedule">Calendrier</a>
+      <a href="#actus" data-fr="Actualités" data-en="News">Actualités</a>
+      <a href="#galerie" data-fr="Galerie" data-en="Gallery">Galerie</a>
+      <a href="#contact" data-fr="Contact" data-en="Contact">Contact</a>
+    </div>
+  </nav>
+
+  <header id="accueil" class="hero">
+    <div class="container inner">
+      <div>
+        <span class="badge" data-fr="🏀 ASBC • Esprit d'équipe" data-en="🏀 ASBC • Team Spirit">🏀 ASBC • Esprit d'équipe</span>
+        <h1 class="title" data-fr="Association Santa Basketball Club" data-en="Santa Basketball Club Association">Association Santa Basketball Club</h1>
+        <p class="subtitle" data-fr="Club de basket dynamique et formateur. Retrouvez ici nos équipes, notre calendrier, les résultats des matchs et toutes les actualités du club." data-en="A dynamic, training-focused basketball club. Find teams, schedule, results and club news here.">Club de basket dynamique et formateur. Retrouvez ici nos équipes, notre calendrier, les résultats des matchs et toutes les actualités du club.</p>
+        <div class="hero-cta">
+          <a class="btn primary" href="#actus" data-fr="Voir les actualités" data-en="See news">Voir les actualités</a>
+          <a class="btn" href="#calendrier" data-fr="Calendrier & résultats" data-en="Schedule & results">Calendrier & résultats</a>
+        </div>
+      </div>
+      <div class="hero-card" aria-label="Prochain match">
+        <h3 data-fr="Prochain match" data-en="Next match">Prochain match</h3>
+        <div style="display:grid;grid-template-columns:1fr auto;gap:.4rem;align-items:center">
+          <div>
+            <div class="tag">Seniors</div>
+            <p style="margin:.3rem 0 0;font-weight:700" data-fr="ASBC vs Rivaux City" data-en="ASBC vs Rivals City">ASBC vs Rivaux City</p>
+            <p style="margin:.1rem 0 0;opacity:.8" data-fr="Samedi 14:30 — Gymnase Municipal" data-en="Sat 14:30 — Municipal Gym">Samedi 14:30 — Gymnase Municipal</p>
+          </div>
+          <div style="text-align:right">
+            <div style="font-size:1.6rem;font-weight:900;color:var(--orange)">14</div>
+            <div style="font-size:.8rem;opacity:.8">Sept</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section id="apropos">
+    <div class="container">
+      <div class="section-title"><span class="dot"></span><h2 data-fr="À propos du club" data-en="About the club">À propos du club</h2></div>
+      <div class="grid cols-2">
+        <div class="card">
+          <h3 data-fr="Notre mission" data-en="Our mission">Notre mission</h3>
+          <p data-fr="Promouvoir le basketball pour tous à Santa : formation des jeunes, compétitions, esprit d'équipe et engagement citoyen." data-en="Promote basketball for everyone in Santa: youth training, competitions, team spirit and civic engagement.">Promouvoir le basketball pour tous à Santa : formation des jeunes, compétitions, esprit d'équipe et engagement citoyen.</p>
+        </div>
+        <div class="card">
+          <h3 data-fr="Nos valeurs" data-en="Our values">Nos valeurs</h3>
+          <p data-fr="Respect, travail, solidarité. Sur et en dehors du terrain." data-en="Respect, hard work, solidarity. On and off the court.">Respect, travail, solidarité. Sur et en dehors du terrain.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="equipes">
+    <div class="container">
+      <div class="section-title"><span class="dot"></span><h2 data-fr="Équipes" data-en="Teams">Équipes</h2></div>
+      <div class="grid cols-3">
+        <div class="card"><div class="tag">U13</div><h3 data-fr="U13 Mixte" data-en="U13 Mixed">U13 Mixte</h3><p data-fr="Entraînements : Mer & Ven 17:30–19:00" data-en="Training: Wed & Fri 17:30–19:00">Entraînements : Mer & Ven 17:30–19:00</p></div>
+        <div class="card"><div class="tag">U17</div><h3 data-fr="U17 Garçons" data-en="U17 Boys">U17 Garçons</h3><p data-fr="Entraînements : Mar & Jeu 18:00–19:30" data-en="Training: Tue & Thu 18:00–19:30">Entraînements : Mar & Jeu 18:00–19:30</p></div>
+        <div class="card"><div class="tag">Seniors</div><h3 data-fr="Seniors" data-en="Seniors">Seniors</h3><p data-fr="Entraînements : Mar & Ven 19:30–21:30" data-en="Training: Tue & Fri 19:30–21:30">Entraînements : Mar & Ven 19:30–21:30</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="calendrier">
+    <div class="container">
+      <div class="section-title"><span class="dot"></span><h2 data-fr="Calendrier & résultats" data-en="Schedule & results">Calendrier & résultats</h2></div>
+      <div class="card">
+        <table aria-label="Tableau des matchs et résultats" id="resultsTable">
+          <thead><tr><th data-fr="Date" data-en="Date">Date</th><th data-fr="Catégorie" data-en="Category">Catégorie</th><th data-fr="Match" data-en="Match">Match</th><th data-fr="Résultat" data-en="Result">Résultat</th></tr></thead>
+          <tbody id="resultsBody"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="actus">
+    <div class="container">
+      <div class="section-title"><span class="dot"></span><h2 data-fr="Actualités" data-en="News">Actualités</h2></div>
+      <div id="newsGrid" class="grid cols-3"></div>
+    </div>
+  </section>
+
+  <section id="galerie">
+    <div class="container">
+      <div class="section-title"><span class="dot"></span><h2 data-fr="Galerie" data-en="Gallery">Galerie</h2></div>
+      <div class="gallery">
+        <img src="assets/news1.jpg" alt="photo"/>
+        <img src="assets/news2.jpg" alt="photo"/>
+        <img src="assets/news3.jpg" alt="photo"/>
+        <img src="assets/news4.jpg" alt="photo"/>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="container">
+      <div class="section-title"><span class="dot"></span><h2 data-fr="Contact" data-en="Contact">Contact</h2></div>
+      <div class="grid cols-2">
+        <div class="card">
+          <h3 data-fr="Nous écrire" data-en="Write to us">Nous écrire</h3>
+          <form id="contactForm" action="mailto:contact@asbc.example" method="post" enctype="text/plain">
+            <input name="Nom" placeholder="Votre nom" data-fr-placeholder="Votre nom" data-en-placeholder="Your name" required />
+            <input name="Email" type="email" placeholder="Votre email" data-fr-placeholder="Votre email" data-en-placeholder="Your email" required />
+            <textarea name="Message" rows="5" placeholder="Votre message" data-fr-placeholder="Votre message" data-en-placeholder="Your message" required></textarea>
+            <button type="submit" data-fr="Envoyer" data-en="Send">Envoyer</button>
+          </form>
+        </div>
+        <div class="card">
+          <h3 data-fr="Infos club" data-en="Club info">Infos club</h3>
+          <p><strong data-fr="Email :" data-en="Email:">Email :</strong> contact@asbc.example</p>
+          <p><strong data-fr="Gymnase :" data-en="Gym:">Gymnase :</strong> Adresse du gymnase, Santa</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>© <span id="year"></span> ASBC</div>
+      <div data-fr="Fait avec ❤️ et beaucoup de 💪" data-en="Made with ❤️ and a lot of 💪">Fait avec ❤️ et beaucoup de 💪</div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
